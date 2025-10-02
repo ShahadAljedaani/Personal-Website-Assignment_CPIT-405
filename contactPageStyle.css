@@ -1,0 +1,260 @@
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+    height: 100%;
+}
+
+/* 
+   Body and Header
+ */
+body {
+  background-image: url("bg13.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  margin: 0;
+  padding: 0;
+  font-family: 'Times New Roman', Times, serif;
+   display: flex;         
+  flex-direction: column; 
+  min-height: 100vh;
+}
+
+header {
+  background-color: black;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 30px;
+  border-bottom: 2px solid #333;
+  position: sticky;
+   top: 0; 
+   z-index: 1000;
+}
+
+.site-title h1 { color: white; font-size: 28px; margin: 0; }
+.site-title h3 { color: darkred; font-size: 18px; margin: 0; }
+
+nav ul {
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+nav ul li a:hover,
+nav ul li a.active {
+  color: darkred;
+  border-bottom: 2px solid darkred;
+}
+
+/* 
+   Profile + Layout
+ */
+.cv-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.profile-logo {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profile-logo img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid white;
+}
+
+.profile-logo .contact-info {
+  margin-top: 20px;
+  padding-top: 10px;
+  border-top: 2px solid darkred;
+  text-align: center;
+  font-size: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.profile-logo .social-media {
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 2px solid darkred;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.profile-logo .social-media a {
+    color: white;
+    font-size: 22px;
+    transition: transform 0.3s, color 0.3s;
+}
+
+.profile-logo .social-media a:hover {
+    color: darkred;
+    transform: scale(1.2);
+}
+
+.social-media img {
+    width: 50px;
+    height: auto;
+    transition: transform 0.3s;
+}
+
+.social-media img:hover {
+    transform: scale(1.2);
+}
+
+
+.profile-logo .contact-info p {
+    margin: 0;
+    white-space: normal;
+    width: 100%;
+    color: white;       
+}
+
+.profile-logo .contact-info a {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+.profile-logo .contact-info a:hover {
+  color: darkred;
+  border-bottom: 1px solid darkred;
+}
+
+/* 
+   Contact Form
+ */
+.cv-sections {
+  flex: 1 1 600px;
+  min-width: 400px;
+}
+
+.cv-subsection {
+  background-color: #111;
+  padding: 20px;
+  border-radius: 8px;
+  margin: 20px auto;
+  max-width: 700px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+.table-title {
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 15px;
+  border-bottom: 2px solid darkred;
+  padding-bottom: 5px;
+  text-align: center;
+}
+
+/* Form fields */
+.contact-form label {
+  display: block;
+  font-weight: bold;
+  color: white;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+.contact-form .required {
+  color: darkred;
+}
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #333;
+  border-radius: 5px;
+  background-color: #222;
+  color: white;
+  font-size: 16px;
+}
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: darkred;
+}
+
+/* Radio buttons inline */
+.radio-group {
+    margin-top: 15px;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 20px; 
+}
+
+.radio-group span {
+    font-weight: bold;
+}
+
+.radio-group label {
+    margin: 0; 
+    display: flex;
+    align-items: center;
+    gap: 5px; 
+}
+
+
+/* Submit button */
+.contact-form button {
+  margin-top: 20px;
+  padding: 12px 20px;
+  background-color: darkred;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.contact-form button:hover {
+  background-color: #a00000;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .profile-logo img { width: 150px; height: 150px; }
+  .contact-form input, .contact-form textarea { font-size: 14px; }
+}
+
+/* 
+Footer
+ */
+footer {
+  position: relative;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+  padding: 15px 0;
+  background-color: black;
+  color: white;
+  border-top: 2px solid darkred;
+}
+
+#contact-section {
+  flex: 1;
+}

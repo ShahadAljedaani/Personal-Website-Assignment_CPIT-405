@@ -1,0 +1,284 @@
+
+/* Smooth scrolling (optional but recommended) */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Body background, font-family already satisfies requirements  */
+body {
+    background-image: url("bg13.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;          
+    flex-direction: column; 
+    min-height: 100vh;      
+
+}
+#CV { 
+    flex: 1; 
+}
+
+header {
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 30px;
+    border-bottom: 2px solid #333;
+    position: sticky; 
+    top: 0;          
+    z-index: 1000;   
+}
+
+.site-title h1 { color: white; font-size: 28px; margin: 0; }
+.site-title h3 { color: darkred; font-size: 18px; margin: 0; }
+
+/* Navigation styling */
+nav ul {
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    transition: color 0.3s, transform 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    color: darkred;
+    border-bottom: 2px solid darkred;
+    transform: scale(1.05); 
+}
+
+/* 
+   Profile and container
+ */
+.cv-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 20px;
+    align-content: flex-start;
+}
+
+/* Profile logo */
+.profile-logo {
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.profile-logo img {
+    width: 200px;     
+    height: 200px;    
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid white;
+}
+
+/* 
+   Contact Info
+ */
+.profile-logo .contact-info {
+    margin-top: 20px;
+    padding-top: 10px;
+    border-top: 2px solid darkred;
+    text-align: center;
+    font-size: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+}
+
+.profile-logo .contact-info p {
+    margin: 0;
+    color: white;
+    font-size: 18px;
+}
+
+.profile-logo .contact-info a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.profile-logo .contact-info a:hover {
+    color: darkred;
+    border-bottom: 1px solid darkred;
+}
+
+/* 
+   Social Media 
+ */
+.profile-logo .social-media {
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 2px solid darkred;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.profile-logo .social-media a {
+    color: white;
+    font-size: 22px;
+    transition: transform 0.3s, color 0.3s;
+}
+
+.profile-logo .social-media a:hover {
+    color: darkred;
+    transform: scale(1.2);
+}
+
+.social-media img {
+    width: 50px;
+    height: auto;
+    transition: transform 0.3s;
+}
+
+.social-media img:hover {
+    transform: scale(1.2);
+}
+
+/* 
+   Main Content / Tables
+ */
+.cv-sections {
+    flex: 1 1 600px; 
+    min-width: 400px;
+}
+
+table {
+    width: 90%;
+    max-width: 1100px;
+    border-collapse: collapse;
+    margin: 20px auto;
+    background-color: #111;
+    border-radius: 8px;
+    overflow: hidden;
+    table-layout: fixed;
+}
+
+thead { background-color: darkred; color: white; }
+thead th {
+    padding: 12px;
+    font-size: 18px;
+    word-wrap: break-word;
+}
+
+tbody td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #333;
+    font-size: 16px;
+    word-wrap: break-word;
+    color: white;
+}
+
+tbody td:first-child { min-width: 120px; }
+tbody td:nth-child(2) { min-width: 140px; }
+
+.cv-subsection:first-of-type tbody tr:nth-child(odd) { background-color: #1a1a1a; }
+.cv-subsection:first-of-type tbody tr:nth-child(even) { background-color: #222; }
+
+.day-separator td { border-top: 2px dashed darkred !important; }
+
+.cv-subsection:last-of-type table { max-width: 700px; }
+
+.cv-subsection:last-of-type tbody tr:nth-child(odd) { background-color: #333; }
+.cv-subsection:last-of-type tbody tr:nth-child(even) { background-color: #444; }
+
+.cv-subsection:last-of-type tbody tr:nth-child(odd):hover { 
+    background-color: #a06666; 
+    color: black;
+    cursor: pointer;
+}
+.cv-subsection:last-of-type tbody tr:nth-child(even):hover { 
+    background-color: #888888;  
+    color: black;
+    cursor: pointer;
+}
+
+.separator-line { border-top: 2px dashed darkred; margin: 40px 0; }
+
+.table-title {
+    font-size: 22px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 15px;
+    border-bottom: 2px solid darkred;
+    padding-bottom: 5px;
+    text-align: center;
+}
+
+
+/* 
+   Responsive adjustments
+ */
+@media (max-width: 900px) {
+    .cv-header {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    .cv-sections {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    table, th, td { font-size: 14px; }
+    .profile-logo img { width: 150px; height: 150px; }
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        padding: 15px;
+    }
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+}
+
+/* 
+   Images
+ */
+img {
+    max-width: 100%; 
+    height: auto;    
+}
+
+
+/* 
+   Footer
+ */
+footer {
+    background-color: black;
+    color: white;
+    font-size: 16px;
+    border-top: 2px solid darkred;
+    text-align: center;
+    padding: 15px 0;
+}

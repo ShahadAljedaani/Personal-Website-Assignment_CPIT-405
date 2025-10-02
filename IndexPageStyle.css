@@ -1,0 +1,346 @@
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+    height: 100%;
+}
+
+/* Make body take full height for sticky footer */
+body {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+
+    background-image: url("bg13.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+}
+
+/* Ensure main sections expand to push footer down */
+body > section,
+body > main {
+    flex: 1 0 auto;
+}
+
+/* Reset ul styling */
+ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+/* Headings */
+h1, h2 {
+    color: white;
+}
+
+p {
+    color: white;
+    font-size: 20px;
+}
+
+/* Header with site title + nav */
+header {
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 30px;
+    border-bottom: 2px solid #333;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Site title styling */
+.site-title h1 {
+    color: white;
+    font-size: 28px;
+    margin: 0;
+}
+
+.site-title h3 {
+    color: darkred;
+    font-size: 18px;
+    margin: 0;
+}
+
+/* Navigation styling */
+nav {
+    display: flex;
+    justify-content: flex-end;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 1;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+/* Section-specific hover for links */
+a[href="#CV"]:hover,
+a[href="#schedule"]:hover,
+a[href="#contact"]:hover {
+    color: white;
+    border-bottom: 1px solid white;
+}
+
+/* General hover for other links */
+nav ul li a:hover {
+    color: darkred;
+    transform: scale(1.05);
+}
+
+/* CV Section */
+#CV {
+    padding: 60px 20px;
+}
+
+/* Flex container for logo + subsections */
+.cv-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* Profile logo styling */
+.profile-logo {
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Profile image */
+.profile-logo img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid white;
+}
+
+/* CV Navigator under profile image */
+.cv-navigator {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.cv-navigator a.nav-link {
+    color: white;
+    text-decoration: none;
+    padding: 5px 12px;
+    margin: 0 5px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.cv-navigator a.nav-link:hover {
+    background-color: darkred;
+    transform: scale(1.05);
+}
+
+.cv-navigator .separator {
+    color: #555;
+    margin: 0 5px;
+}
+
+/* Contact info under navigator */
+.profile-logo .contact-info {
+    margin-top: 20px;
+    padding-top: 10px;
+    border-top: 2px solid darkred;
+    text-align: center;
+    font-size: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.profile-logo .contact-info a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.profile-logo .contact-info a:hover {
+    color: darkred;
+    border-bottom: 1px solid darkred;
+}
+
+/* Social Media under contact info */
+.profile-logo .social-media {
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 2px solid darkred;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.profile-logo .social-media a {
+    color: white;
+    font-size: 22px;
+    transition: transform 0.3s, color 0.3s;
+}
+
+.profile-logo .social-media a:hover {
+    color: darkred;
+    transform: scale(1.2);
+}
+
+.social-media img {
+    width: 50px;
+    height: auto;
+    transition: transform 0.3s;
+}
+
+.social-media img:hover {
+    transform: scale(1.2);
+}
+
+/* Subsections container next to logo */
+.cv-sections {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    flex: 1;
+}
+
+/* Individual CV subsections */
+.cv-subsection {
+    background-color: #111;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Headings inside CV */
+#CV h2 {
+    font-size: 22px;
+    line-height: 1.4;
+    margin-bottom: 10px;
+    border-bottom: 2px solid darkred;
+    padding-bottom: 5px;
+}
+
+/* Paragraphs inside CV */
+#CV p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 10px 0;
+}
+
+/* Pseudo-element for About Me first letter */
+#AboutMe p::first-letter {
+    font-size: 28px;
+    font-weight: bold;
+    color: darkred;
+}
+
+/* Pseudo-elements for decorative symbols before and after About Me */
+#AboutMe::before {
+    content: "“";
+    color: darkred;
+    font-size: 24px;
+    vertical-align: top;
+}
+#AboutMe::after {
+    content: "”";
+    color: darkred;
+    font-size: 24px;
+    vertical-align: bottom;
+}
+
+/* Remove underline from all links */
+a {
+    text-decoration: none;
+    transition: color 0.3s;
+    color: darkred;
+}
+
+/* Special styling for email and phone links */
+a[href^="mailto:"],
+a[href^="tel:"] {
+    color: white;
+    font-weight: bold;
+}
+
+a[href^="mailto:"]:hover,
+a[href^="tel:"]:hover {
+    color: darkred;
+    border-bottom: 1px solid darkred;
+}
+
+/* Fast highlight effect on clicked section */
+@keyframes flash-border {
+    0% { box-shadow: 0 0 0px 0px darkred; }
+    50% { box-shadow: 0 0 15px 5px darkred; }
+    100% { box-shadow: 0 0 0px 0px darkred; }
+}
+
+.cv-subsection:target {
+    animation: flash-border 0.5s ease-in-out;
+}
+
+/* CV Section Responsive */
+@media (max-width: 900px) {
+    .cv-header {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    .cv-sections {
+        width: 100%;
+    }
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        padding: 15px;
+    }
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+}
+
+/* Responsive images */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Footer */
+footer {
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    padding: 15px 0;
+    background-color: black;
+    color: white;
+    font-size: 16px;
+    border-top: 2px solid darkred;
+}

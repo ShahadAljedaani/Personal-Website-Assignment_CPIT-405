@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Me</title>
+  <link rel="stylesheet" href="contactPageStyle.css">
+</head>
+<body>
+
+<header>
+   <div class="site-title">
+        <h1>My Personal Website Shahad Aljedaani - SJ</h1>
+        <h3>Senior IT Student</h3>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="index.html">CV</a></li>
+      <li><a href="schedule.html">Class Schedule</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section id="contact-section">
+  <div class="cv-header">
+
+    <!-- Profile Logo + Contact -->
+    <div class="profile-logo">
+      <img src="My personal LOGO.png" alt="Profile Logo">
+        
+    <!-- Contact Info under profile image -->
+    <div class="contact-info" id="contact">
+        <p>Email: <a href="Shal0001@stu.kau.edu.sa">Shal0001@stu.kau.edu.sa</a></p>
+        <p>Phone: <a href="tel:0553314424">0553314424</a></p>
+    </div>
+
+ <!-- Social Media: LinkedIn + GitHub -->
+    <div class="social-media">
+        <a href="https://www.linkedin.com/in/shahad-aljedaani-5a05b22a0?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank">
+            <img src="LinkedIn_icon.png" alt="LinkedIn">
+        </a>
+        <a href="https://github.com/ShahadAljedaani" target="_blank">
+            <img src="gitHub icon.png" alt="GitHub">
+        </a>
+    </div>
+    </div>
+
+    
+
+    <!-- Contact Form -->
+    <div class="cv-sections">
+      <div class="cv-subsection">
+        <div class="table-title">Get in Touch</div>
+        <form action="https://webhook.site/bff4ede4-1a84-47ba-a5aa-5ffc11eb75ba" 
+        method="POST" class="contact-form">
+          
+          <!-- Name -->
+          <label for="name">Name <span class="required">*</span></label>
+          <input type="text" id="name" name="name" required>
+
+          <!-- Email -->
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email">
+
+          <!-- Message -->
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="10" required></textarea>
+
+          <!-- Message Type -->
+          <div class="radio-group">
+            <span>Message Type:</span>
+            <label><input type="radio" name="type" value="Inquiry" checked> Inquiry</label>
+            <label><input type="radio" name="type" value="Complaint"> Complaint</label>
+          </div>
+
+          <!-- Submit -->
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </div>
+
+  </div>
+</section>
+<footer>
+  <p>&copy; 2025 My Personal Website  Shahad Aljedaani - SJ. All rights reserved.</p>
+</footer>
+
+
+</body>
+</html>
